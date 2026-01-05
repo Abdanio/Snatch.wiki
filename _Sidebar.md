@@ -39,9 +39,9 @@ Size: ~112 MB
 
 **Abdanio Parchezzi**
 
-📧 Email: [abdanioparchezzi@gmail.com](mailto:cheeksparchezzi@gmail.com)
+📧 Email: [cheeksparchezzi@gmail.com](mailto:cheeksparchezzi@gmail.com)
 
-📷 Instagram: [@abdanioparchezzi](https://instagram.com/oktramdani)
+📷 Instagram: [@oktramdani](https://instagram.com/oktramdani)
 
 💻 GitHub: [@Abdanio](https://github.com/Abdanio)
 
